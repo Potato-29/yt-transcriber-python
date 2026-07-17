@@ -1,14 +1,26 @@
 [project]
 name = "yt-vid-transcriber"
 version = "0.1.0"
-description = "Add your description here"
+description = "YouTube -> Instagram reel content pipeline (transcript, AI highlights, video, auto-post)"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "edge-tts>=7.2.8",
     "fastapi>=0.116.1",
     "groq>=0.30.0",
+    "imageio-ffmpeg>=0.6.0",
+    "instagrapi>=2.1.5",
+    "moviepy>=2.0",
+    "pillow>=11.3.0",
+    "pydantic-settings>=2.14.2",
     "python-dotenv>=1.1.1",
-    "pytube>=15.0.0",
-    "pytubefix>=9.4.1",
+    "requests>=2.34.2",
     "uvicorn>=0.27.0",
+    "youtube-transcript-api>=1.2.4",
+    "yt-dlp>=2026.7.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
 ]

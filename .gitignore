@@ -8,5 +8,15 @@ wheels/
 
 # Virtual environments
 .venv
-audio.mp4
 .env
+
+# Secrets / sessions
+po_token.json
+ig_session.json
+
+# Generated media
+outputs/
+audio.mp4
+*.mp4
+*.mp3
+*.wav
